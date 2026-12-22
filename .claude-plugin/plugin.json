@@ -1,0 +1,6 @@
+{
+  "name": "mortimer",
+  "version": "0.1.0",
+  "description": "Goth-punk look for Claude, with Mortimer the resident bat in a side panel",
+  "types": "./types/index.d.ts"
+}

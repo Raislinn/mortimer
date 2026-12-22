@@ -1,0 +1,5 @@
+{
+  "name": "mortimer",
+  "owner": { "name": "Mortimer's Keeper" },
+  "plugins": [{ "name": "mortimer", "source": "./" }]
+}
